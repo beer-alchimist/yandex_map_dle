@@ -1,0 +1,1 @@
+<div class="ym-balloon"><img class="ym-balloon-logo" src="{logo}" alt=""><strong>{title}</strong><small>{type_name}</small><hr><p>⌖ {address}</p><p>☎ {phones}</p><p>◷ {working_hours}</p><a href="{url}">Подробнее</a></div>

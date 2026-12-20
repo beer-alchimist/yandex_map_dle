@@ -1,0 +1,1 @@
+export function tab(name){document.querySelectorAll('#ym-admin [data-tab]').forEach(x=>x.classList.toggle('active',x.dataset.tab===name));document.querySelectorAll('#ym-admin [data-page]').forEach(x=>x.hidden=x.dataset.page!==name);}

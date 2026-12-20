@@ -1,0 +1,19 @@
+#ym-admin .ym-toolbar-field{flex:1;min-width:0;font-weight:600;display:grid;gap:6px}
+#ym-admin .ym-select{position:relative;min-width:0;font-weight:400}
+#ym-admin .ym-select-trigger{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:left;background:#fff;min-height:42px}
+#ym-admin .ym-select-trigger span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#ym-admin .ym-select-menu{position:absolute;top:calc(100% + 4px);left:0;right:0;min-width:100%;max-height:240px;overflow:auto;z-index:20;background:#fff;border:1px solid var(--ym-border);border-radius:9px;padding:4px;box-shadow:0 6px 20px #172a5026}
+#ym-admin .ym-select-menu button{display:block;width:100%;text-align:left;background:white;border:0;padding:9px;overflow-wrap:anywhere;white-space:normal}
+#ym-admin .ym-select-menu button:hover,#ym-admin .ym-select-menu button:focus-visible,#ym-admin .ym-select-menu button[aria-pressed=true]{background:#e8efff;color:var(--ym-blue)}
+#ym-admin .ym-select-empty{display:block;padding:9px;color:var(--ym-muted)}
+#ym-admin .ym-pagination .ym-select{min-width:76px}
+#ym-admin .ym-pagination .ym-select-menu{top:auto;bottom:calc(100% + 4px)}
+#ym-admin .ym-field{display:grid;gap:6px;min-width:0}
+#ym-admin button[data-default-switch]{padding:3px;width:42px;height:24px;border:0;border-radius:20px;background:#aeb9ca;display:flex;align-items:center;justify-content:flex-start}
+#ym-admin button[data-default-switch][aria-checked=true]{background:var(--ym-blue);justify-content:flex-end}
+#ym-admin button[data-default-switch] span{width:18px;height:18px;border-radius:50%;background:#fff}
+#ym-admin .ym-switch{display:flex;gap:10px;align-items:center}
+#ym-admin [aria-invalid=true]{border-color:#dc2626!important}
+#ym-admin .ym-dialog-toasts{position:sticky;bottom:0;display:grid;gap:8px;z-index:25}
+#ym-admin .ym-dialog-toasts:empty{display:none}
+@media(max-width:750px){#ym-admin .ym-toolbar-field{min-width:180px}}
